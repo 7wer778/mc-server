@@ -81,7 +81,7 @@
           <div class="ip-box glass glass--live" data-reveal style="--delay:150ms">
             <div class="ip-row">
               <span class="ip-row__label">Java</span>
-              <span class="ip-row__value" id="ipJava">-</span>
+              <span class="ip-row__value" id="ipJava">cd.5.frp.one:20220</span>
               <button class="ip-copy" data-copy-target="java" aria-label="Copy Java IP">Copy</button>
             </div>
             <div class="ip-row" id="ipBedrockRow">
